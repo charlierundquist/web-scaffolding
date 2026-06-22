@@ -4,13 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://cdn.jsdelivr.net/npm/htmx.org@4.0.0-beta4/dist/htmx.min.js" integrity="sha384-aWZK1NtOs/aWb/+YZdTM8q2JkWEshlMc9mgZ189numT9bwFhyAyYEoO4nO/2dTXt" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/hyperscript.org@0.9.91/dist/_hyperscript.min.js" integrity="sha384-OT9bNmUa5rM34SmxFpRftn2F6GbgM/4xnTmn0z106OE5uvsigkdtUMOpdPKOigyO" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/hyperscript.org@0.9.91/dist/ext/component.min.js"></script>
     <title>Web Scaffold</title>
 </head>
 <body>
+    <script type="text/hyperscript-template" component="web-component">
+        <span>generated from web component</span>
+    </script>
     <h1>Web Scaffolding</h1>
     <ul>
         <li>statically generated</li>
         <li hx-get="dynamic.html" hx-trigger="load">...</li>
+        <li><web-component></web-component></li>
     </ul>
 </body>
 </html>
